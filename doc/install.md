@@ -11,11 +11,7 @@ jq --version
     - [install from source](https://imagemagick.org/script/install-source.php#gsc.tab=0)
 ```sh
 # install and check
-git clone --depth 1 --branch [latest_release_tag] https://github.com/ImageMagick/ImageMagick.git ImageMagick-7.1.2
-cd ImageMagick-7.1.2
-./configure
-make
-sudo make install
+brew install imagemagick-full
 magick --version
 ```
 - install [potrace](https://potrace.sourceforge.net/)

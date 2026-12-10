@@ -1,18 +1,10 @@
 # Prerequisite
-- **perl**, **jq** (usually preinstalled in mac already)
 - shellscript only tested in mac
 
 ## check command
 ```sh
 perl --version
 jq --version
-```
-- install [magick](https://github.com/ImageMagick/ImageMagick) 
-    - for png processing (cropping, convert to pbm)
-    - [install from source](https://imagemagick.org/script/install-source.php#gsc.tab=0)
-```sh
-# install and check
-brew install imagemagick-full
 magick --version
 potrace --version
 fontforge --version
@@ -20,6 +12,7 @@ fontforge --version
 
 ## if not exist then install
 ```sh
+# perl and jq usually preinstalled in mac already
 brew install imagemagick-full # for .png processing (cropping, convert to pbm)
 brew install potrace # for .pbm to .svg conversion
 brew install fontforge # for .svg importing and .ttf generation

@@ -1,8 +1,9 @@
 # Prerequisite
 - **perl**, **jq** (usually preinstalled in mac already)
 - shellscript only tested in mac
+
+## check command
 ```sh
-# install and check
 perl --version
 jq --version
 ```
@@ -13,28 +14,20 @@ jq --version
 # install and check
 brew install imagemagick-full
 magick --version
-```
-- install [potrace](https://potrace.sourceforge.net/)
-    - for pbm to svg conversion
-    - [install from source](https://potrace.sourceforge.net/INSTALL) or from brew
-```sh
-# install and check
-brew install potrace
 potrace --version
-```
-- install [fontforge](https://fontforge.org/en-US/) GUI
-    - for finetuning
-- install [fontforge](https://fontforge.org/en-US/) CLI
-    - for batch .svg importing and .ttf generation
-    - install from brew
-```sh
-# install and check
-brew install fontforge
 fontforge --version
 ```
-- add following command to your .bashrc or "~/.oh-my-zsh/oh-my-zsh.sh"
+
+## if not exist then install
 ```sh
-# install and check
+brew install imagemagick-full # for .png processing (cropping, convert to pbm)
+brew install potrace # for .pbm to .svg conversion
+brew install fontforge # for .svg importing and .ttf generation
+```
+
+## add following command to your .bashrc or "~/.oh-my-zsh/oh-my-zsh.sh"
+```sh
+# install font and check availability
 alias font=<path_to>/font.sh
 font --version
 ```
